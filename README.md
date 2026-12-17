@@ -2,6 +2,8 @@
 
 **Data Analyst | Financial & Accounting Specialist**
 
+[Download my CV (PDF)](https://github.com/yahyaalaa361-hue/yahyaalaa361-hue/blob/main/Yahya-Alaa-CV.pdf) - one page, with the full certifications list.
+
 Business Accounting graduate (Alexandria University, 2026) working with Power BI, SQL, Python and advanced Excel. I clean and validate raw data, model it, and build dashboards and KPI reports that answer a specific question.
 
 I am looking for data analyst, data entry and AI data work.
